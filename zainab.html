@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO ===== -->
+  <title>Your Name | Teacher Portfolio</title>
+  <meta name="description" content="Professional portfolio of Your Name — an experienced teacher sharing qualifications, teaching experience, skills, courses and educational projects." />
+  <meta name="keywords" content="teacher portfolio, educator, teaching, courses, subjects, education, Your Name" />
+  <meta name="author" content="Your Name" />
+  <meta property="og:title" content="Your Name | Teacher Portfolio" />
+  <meta property="og:description" content="An experienced teacher passionate about modern, student-centred education." />
+  <meta property="og:type" content="website" />
+
+  <!-- ===== Fonts ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- ===== Icons ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- ===== Stylesheets ===== -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       1. PRELOADER
+  ============================================================ -->
+  <div id="preloader">
+    <div class="loader-ring"></div>
+    <p class="loader-text">Loading Portfolio…</p>
+  </div>
+
+  <!-- ============================================================
+       2. CUSTOM CURSOR
+  ============================================================ -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+
+  <!-- ============================================================
+       3. ANIMATED BACKGROUND
+  ============================================================ -->
+  <div class="bg-animated" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ============================================================
+       4. NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">
+        <span class="logo-mark">YN</span>
+        <span class="logo-text">Your<span class="grad-text">Name</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#courses">Courses</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark and light mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="navToggle" class="icon-btn nav-toggle" aria-label="Open menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         5. HERO / HOME
+    ============================================================ -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-text">
+          <span class="badge reveal"><i class="fa-solid fa-graduation-cap"></i> Welcome to my portfolio</span>
+
+          <h1 class="reveal">
+            Hi, I'm <span class="grad-text">Your Name</span>
+          </h1>
+
+          <h2 class="hero-role reveal">
+            I am <span id="typed" class="typed"></span><span class="caret" aria-hidden="true">|</span>
+          </h2>
+
+          <p class="hero-desc reveal">
+            A dedicated educator with over <strong>10 years</strong> of classroom experience,
+            helping students discover the joy of learning through clarity, creativity and care.
+            I blend traditional teaching values with modern technology to build confident,
+            curious and independent learners.
+          </p>
+
+          <div class="hero-btns reveal">
+            <a href="#projects" class="btn btn-primary">
+              Explore My Portfolio <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i class="fa-regular fa-paper-plane"></i> Contact Me
+            </a>
+            <button class="btn btn-outline" id="downloadCV">
+              <i class="fa-solid fa-download"></i> Download CV
+            </button>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div class="stat">
+              <h3><span class="counter" data-count="10">0</span>+</h3>
+              <p>Years Teaching</p>
+            </div>
+            <div class="stat">
+              <h3><span class="counter" data-count="1500">0</span>+</h3>
+              <p>Students Taught</p>
+            </div>
+            <div class="stat">
+              <h3><span class="counter" data-count="24">0</span>+</h3>
+              <p>Awards &amp; Certs</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-card glass tilt">
+            <div class="profile-glow"></div>
+            <!-- Replace this div with: <img src="images/profile.jpg" alt="Your Name"> -->
+            <div class="profile-img">
+              <span>YN</span>
+            </div>
+            <h3>Your Name</h3>
+            <p class="profile-role">Senior Teacher &amp; Curriculum Mentor</p>
+            <div class="profile-socials">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+
+          <div class="float-chip chip-1 glass"><i class="fa-solid fa-book-open"></i> Curriculum Expert</div>
+          <div class="float-chip chip-2 glass"><i class="fa-solid fa-award"></i> Award Winner</div>
+          <div class="float-chip chip-3 glass"><i class="fa-solid fa-chalkboard-user"></i> 10+ Years</div>
+        </div>
+
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         6. ABOUT ME
+    ============================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">About Me</span>
+          <h2>Teaching is not my <span class="grad-text">job</span> — it is my <span class="grad-text">purpose</span></h2>
+          <p>Every learner is unique. My classroom is a place where curiosity is rewarded.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card glass reveal tilt">
+            <i class="fa-solid fa-lightbulb about-icon"></i>
+            <h3>My Teaching Philosophy</h3>
+            <p>
+              I believe learning happens best when students feel safe, respected and genuinely
+              interested. I design lessons that connect curriculum content to real life, encourage
+              questioning, and give every student a voice in the room.
+            </p>
+          </div>
+
+          <div class="about-card glass reveal tilt">
+            <i class="fa-solid fa-heart about-icon"></i>
+            <h3>My Passion for Education</h3>
+            <p>
+              For me, teaching is about more than marks. It is about building confidence,
+              character and critical thinking. Watching a struggling student finally say
+              "I understand it now" is the reward that keeps me inspired every single day.
+            </p>
+          </div>
+
+          <div class="about-info glass reveal">
+            <h3><i class="fa-solid fa-id-card"></i> Personal Information</h3>
+            <ul class="info-list">
+              <li><span>Name</span><strong>Your Name</strong></li>
+              <li><span>Designation</span><strong>Senior Teacher</strong></li>
+              <li><span>Experience</span><strong>10+ Years</strong></li>
+              <li><span>Subjects</span><strong>Mathematics, Science</strong></li>
+              <li><span>Languages</span><strong>English, Urdu</strong></li>
+              <li><span>Location</span><strong>Lahore, Pakistan</strong></li>
+              <li><span>Email</span><strong>your.email@example.com</strong></li>
+              <li><span>Availability</span><strong>Open to opportunities</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. QUALIFICATIONS (TIMELINE)
+    ============================================================ -->
+    <section id="qualifications" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Qualifications</span>
+          <h2>My Academic <span class="grad-text">Journey</span></h2>
+          <p>Degrees, certifications and academic achievements.</p>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card glass">
+              <span class="tl-year">2010 – 2012</span>
+              <h3>M.Phil. in Education</h3>
+              <p class="tl-place"><i class="fa-solid fa-building-columns"></i> University Name</p>
+              <p>Specialised in curriculum development and educational psychology. Thesis on
+                 activity-based learning in secondary schools.</p>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card glass">
+              <span class="tl-year">2006 – 2010</span>
+              <h3>B.Ed. (Bachelor of Education)</h3>
+              <p class="tl-place"><i class="fa-solid fa-building-columns"></i> University Name</p>
+              <p>Graduated with distinction. Focus on pedagogy, assessment design and classroom management.</p>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card glass">
+              <span class="tl-year">2004 – 2006</span>
+              <h3>M.Sc. Mathematics</h3>
+              <p class="tl-place"><i class="fa-solid fa-building-columns"></i> University Name</p>
+              <p>Advanced studies in algebra, calculus and statistics — the foundation of my subject expertise.</p>
+            </div>
+          </div>
+
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-card glass">
+              <span class="tl-year">2015 – Present</span>
+              <h3>Professional Certifications</h3>
+              <p class="tl-place"><i class="fa-solid fa-certificate"></i> Various Institutes</p>
+              <p>Certified in Digital Classroom Teaching, STEM Education, Inclusive Education and
+                 Google for Education Level 2.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. TEACHING EXPERIENCE
+    ============================================================ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Experience</span>
+          <h2>Where I Have <span class="grad-text">Taught</span></h2>
+          <p>A decade of classroom practice across institutions and grade levels.</p>
+        </div>
+
+        <div class="exp-grid">
+          <article class="exp-card glass reveal tilt">
+            <div class="exp-top">
+              <span class="exp-icon"><i class="fa-solid fa-school"></i></span>
+              <span class="exp-time">2018 – Present</span>
+            </div>
+            <h3>Senior Teacher — Mathematics</h3>
+            <p class="exp-place">School / College Name</p>
+            <ul class="tick-list">
+              <li>Teaching Mathematics to Grades 9–12</li>
+              <li>Head of the Mathematics department</li>
+              <li>Mentoring junior teachers</li>
+            </ul>
+          </article>
+
+          <article class="exp-card glass reveal tilt">
+            <div class="exp-top">
+              <span class="exp-icon"><i class="fa-solid fa-flask"></i></span>
+              <span class="exp-time">2014 – 2018</span>
+            </div>
+            <h3>Science Teacher</h3>
+            <p class="exp-place">School / College Name</p>
+            <ul class="tick-list">
+              <li>Physics &amp; Chemistry for Grades 8–10</li>
+              <li>Set up the school science lab</li>
+              <li>Organised annual science exhibitions</li>
+            </ul>
+          </article>
+
+          <article class="exp-card glass reveal tilt">
+            <div class="exp-top">
+              <span class="exp-icon"><i class="fa-solid fa-chalkboard-user"></i></span>
+              <span class="exp-time">2012 – 2014</span>
+            </div>
+            <h3>Junior Teacher</h3>
+            <p class="exp-place">School / College Name</p>
+            <ul class="tick-list">
+              <li>Mathematics for Grades 5–8</li>
+              <li>Designed remedial learning plans</li>
+              <li>Introduced activity-based learning</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. SKILLS
+    ============================================================ -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Skills</span>
+          <h2>What I Bring to the <span class="grad-text">Classroom</span></h2>
+          <p>A blend of pedagogical expertise and modern digital tools.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-col glass reveal">
+            <h3><i class="fa-solid fa-chalkboard"></i> Teaching Skills</h3>
+
+            <div class="skill">
+              <div class="skill-top"><span>Lesson Planning</span><span>95%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="95"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>Classroom Management</span><span>92%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="92"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>Student Assessment</span><span>90%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="90"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>Curriculum Design</span><span>88%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="88"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-col glass reveal">
+            <h3><i class="fa-solid fa-laptop-code"></i> Communication &amp; Technology</h3>
+
+            <div class="skill">
+              <div class="skill-top"><span>Communication</span><span>96%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="96"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>Digital Classroom Tools</span><span>89%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="89"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>HTML / CSS / JS Basics</span><span>80%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="80"></div></div>
+            </div>
+
+            <div class="skill">
+              <div class="skill-top"><span>Python &amp; Data Literacy</span><span>75%</span></div>
+              <div class="bar"><div class="bar-fill" data-value="75"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. SUBJECTS
+    ============================================================ -->
+    <section id="subjects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Subjects</span>
+          <h2>Subjects I <span class="grad-text">Teach</span></h2>
+          <p>Focused, exam-ready and concept-driven instruction.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-square-root-variable"></i></span>
+            <h3>Mathematics</h3>
+            <p>Algebra, geometry, trigonometry and calculus taught through step-by-step reasoning
+               and plenty of worked practice.</p>
+            <div class="tag-row"><span class="tag">Grade 9–12</span><span class="tag">Exam Prep</span></div>
+          </article>
+
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-atom"></i></span>
+            <h3>Physics</h3>
+            <p>Mechanics, electricity and waves — explained with demonstrations, simulations and
+               real-world examples.</p>
+            <div class="tag-row"><span class="tag">Grade 9–12</span><span class="tag">Lab Work</span></div>
+          </article>
+
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-flask-vial"></i></span>
+            <h3>Chemistry</h3>
+            <p>From the periodic table to organic reactions, with a strong focus on safe, hands-on
+               experimentation.</p>
+            <div class="tag-row"><span class="tag">Grade 9–12</span><span class="tag">Practical</span></div>
+          </article>
+
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-book"></i></span>
+            <h3>English</h3>
+            <p>Grammar, comprehension and creative writing with an emphasis on confident spoken
+               communication.</p>
+            <div class="tag-row"><span class="tag">Grade 6–10</span><span class="tag">Writing</span></div>
+          </article>
+
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-computer"></i></span>
+            <h3>Computer Science</h3>
+            <p>Foundations of programming, problem solving and digital citizenship for the modern
+               learner.</p>
+            <div class="tag-row"><span class="tag">Grade 8–12</span><span class="tag">Coding</span></div>
+          </article>
+
+          <article class="subject-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-earth-asia"></i></span>
+            <h3>General Science</h3>
+            <p>An integrated introduction to biology, chemistry, physics and earth science for
+               middle school students.</p>
+            <div class="tag-row"><span class="tag">Grade 5–8</span><span class="tag">Foundation</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. COURSES
+    ============================================================ -->
+    <section id="courses" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Courses</span>
+          <h2>Courses &amp; <span class="grad-text">Programmes</span></h2>
+          <p>Structured courses with clear learning outcomes.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="course-card glass tilt reveal">
+            <div class="course-badge">Most Popular</div>
+            <span class="card-icon"><i class="fa-solid fa-calculator"></i></span>
+            <h3>Mathematics Mastery — Grade 10</h3>
+            <p class="course-desc">A full-year programme covering the complete Grade 10 syllabus with
+               weekly quizzes and past-paper practice.</p>
+            <ul class="tick-list">
+              <li>Complete syllabus coverage</li>
+              <li>Weekly graded quizzes</li>
+              <li>Past paper walkthroughs</li>
+            </ul>
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 36 Weeks</span>
+              <span><i class="fa-solid fa-signal"></i> Intermediate</span>
+            </div>
+          </article>
+
+          <article class="course-card glass tilt reveal">
+            <div class="course-badge">New</div>
+            <span class="card-icon"><i class="fa-solid fa-code"></i></span>
+            <h3>Intro to Programming for Teens</h3>
+            <p class="course-desc">Python fundamentals for school students — logic, loops, functions
+               and a final mini-project.</p>
+            <ul class="tick-list">
+              <li>Python from scratch</li>
+              <li>Weekly coding tasks</li>
+              <li>Final project showcase</li>
+            </ul>
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 12 Weeks</span>
+              <span><i class="fa-solid fa-signal"></i> Beginner</span>
+            </div>
+          </article>
+
+          <article class="course-card glass tilt reveal">
+            <span class="card-icon"><i class="fa-solid fa-pen-fancy"></i></span>
+            <h3>Exam Skills &amp; Study Strategies</h3>
+            <p class="course-desc">Learn how to revise effectively, manage exam stress and answer
+               questions with precision.</p>
+            <ul class="tick-list">
+              <li>Revision planning</li>
+              <li>Time management</li>
+              <li>Answer structuring</li>
+            </ul>
+            <div class="course-meta">
+              <span><i class="fa-regular fa-clock"></i> 6 Weeks</span>
+              <span><i class="fa-solid fa-signal"></i> All Levels</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         12. ACHIEVEMENTS & AWARDS
+    ============================================================ -->
+    <section id="achievements" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Achievements</span>
+          <h2>Awards &amp; <span class="grad-text">Recognition</span></h2>
+          <p>Milestones from a decade of committed teaching.</p>
+        </div>
+
+        <div class="cards-grid small">
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-trophy"></i>
+            <h3>Best Teacher Award</h3>
+            <p>School / College Name — 2022</p>
+          </div>
+
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-medal"></i>
+            <h3>Excellence in Teaching</h3>
+            <p>District Education Authority — 2021</p>
+          </div>
+
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-certificate"></i>
+            <h3>Google Certified Educator</h3>
+            <p>Level 2 Certification — 2020</p>
+          </div>
+
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-star"></i>
+            <h3>Science Fair Winner</h3>
+            <p>Guided the winning student team — 2019</p>
+          </div>
+
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-users"></i>
+            <h3>Teacher Trainer</h3>
+            <p>Conducted 20+ professional development workshops</p>
+          </div>
+
+          <div class="ach-card glass reveal tilt">
+            <i class="fa-solid fa-book-open-reader"></i>
+            <h3>Published Author</h3>
+            <p>Co-authored a supplementary mathematics workbook</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         13. PROJECTS + LIVE QUIZ (JAVA BACKEND)
+    ============================================================ -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Projects</span>
+          <h2>Educational <span class="grad-text">Projects</span></h2>
+          <p>Resources, activities and tools I have built for my students.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="project-card glass tilt reveal">
+            <div class="project-thumb"><i class="fa-solid fa-flask"></i></div>
+            <h3>Annual Science Exhibition</h3>
+            <p>Organised a school-wide science fair with 80+ student projects across physics,
+               chemistry and biology.</p>
+            <div class="tag-row"><span class="tag">Event</span><span class="tag">STEM</span></div>
+          </article>
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-thumb"><i class="fa-solid fa-book"></i></div>
+            <h3>Digital Lesson Library</h3>
+            <p>A collection of 120+ ready-to-use lesson slides and worksheets shared with the
+               department.</p>
+            <div class="tag-row"><span class="tag">Resource</span><span class="tag">Digital</span></div>
+          </article>
+
+          <article class="project-card glass tilt reveal">
+            <div class="project-thumb"><i class="fa-solid fa-people-group"></i></div>
+            <h3>Peer Tutoring Programme</h3>
+            <p>Designed a student-led tutoring system that improved average class results by 18%.</p>
+            <div class="tag-row"><span class="tag">Programme</span><span class="tag">Mentoring</span></div>
+          </article>
+        </div>
+
+        <!-- Live quiz powered by the Java EducationalModule -->
+        <div class="quiz-card glass reveal" id="quizCard">
+          <div class="quiz-head">
+            <i class="fa-solid fa-brain"></i>
+            <div>
+              <h3>Quick Learning Quiz</h3>
+              <p class="quiz-sub">Live demo powered by the <code>Java EducationalModule</code> backend.</p>
+            </div>
+          </div>
+
+          <div class="quiz-body">
+            <p id="quizQuestion" class="quiz-question">Press “Start Quiz” to load a question from the Java module.</p>
+            <div id="quizOptions" class="quiz-options"></div>
+            <div id="quizFeedback" class="quiz-feedback" role="status" aria-live="polite"></div>
+            <button id="quizStart" class="btn btn-primary btn-sm">
+              <i class="fa-solid fa-play"></i> Start Quiz
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         14. TESTIMONIALS
+    ============================================================ -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Testimonials</span>
+          <h2>What Students &amp; <span class="grad-text">Parents Say</span></h2>
+          <p>Feedback from the people who matter most.</p>
+        </div>
+
+        <div class="testi-wrap reveal">
+          <div class="testi-track" id="testiTrack">
+
+            <div class="testi-slide">
+              <div class="testi-card glass">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p>“The way concepts are explained makes even difficult topics feel simple.
+                   Mathematics finally makes sense to me.”</p>
+                <div class="testi-author">
+                  <span class="avatar">SA</span>
+                  <div><h4>Student A</h4><small>Grade 10 Student</small></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-slide">
+              <div class="testi-card glass">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p>“My daughter's confidence has grown enormously this year. The regular feedback
+                   and personal attention made all the difference.”</p>
+                <div class="testi-author">
+                  <span class="avatar">PA</span>
+                  <div><h4>Parent A</h4><small>Parent of Grade 9 Student</small></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testi-slide">
+              <div class="testi-card glass">
+                <i class="fa-solid fa-quote-left quote-icon"></i>
+                <p>“A teacher who genuinely cares about every student. The classroom environment
+                   is supportive, structured and always encouraging.”</p>
+                <div class="testi-author">
+                  <span class="avatar">SB</span>
+                  <div><h4>Student B</h4><small>Grade 12 Student</small></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="testi-nav">
+            <button id="testiPrev" class="icon-btn" aria-label="Previous testimonial">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="testi-dots" id="testiDots"></div>
+            <button id="testiNext" class="icon-btn" aria-label="Next testimonial">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         15. CONTACT
+    ============================================================ -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Contact</span>
+          <h2>Let's <span class="grad-text">Connect</span></h2>
+          <p>Have a question about teaching, tuition or collaboration? Send me a message.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info glass reveal">
+            <h3>Get in touch</h3>
+            <p class="contact-lead">I usually reply within 24 hours on working days.</p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="ci-icon"><i class="fa-solid fa-envelope"></i></span>
+                <div><small>Email</small><strong>your.email@example.com</strong></div>
+              </li>
+              <li>
+                <span class="ci-icon"><i class="fa-solid fa-phone"></i></span>
+                <div><small>Phone</small><strong>+92 300 0000000</strong></div>
+              </li>
+              <li>
+                <span class="ci-icon"><i class="fa-solid fa-location-dot"></i></span>
+                <div><small>Location</small><strong>Lahore, Pakistan</strong></div>
+              </li>
+            </ul>
+
+            <div class="contact-socials">
+              <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+              <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form glass reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Full name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="What is this about?" required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="6" placeholder="Write your message…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <i class="fa-regular fa-paper-plane"></i> Send Message
+            </button>
+
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       16. FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-col">
+        <a href="#home" class="logo">
+          <span class="logo-mark">YN</span>
+          <span class="logo-text">Your<span class="grad-text">Name</span></span>
+        </a>
+        <p class="footer-desc">
+          Dedicated educator committed to helping every student discover their potential
+          through clear explanations, patience and modern teaching methods.
+        </p>
+        <div class="contact-socials small">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#qualifications">Qualifications</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul class="footer-links">
+          <li><a href="#subjects">Subjects</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><i class="fa-solid fa-envelope"></i> your.email@example.com</li>
+          <li><i class="fa-solid fa-phone"></i> +92 300 0000000</li>
+          <li><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; <span id="year"></span> Your Name. All rights reserved.</p>
+      <p>Built with HTML, CSS, JavaScript, Python &amp; Java.</p>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       17. BACK TO TOP
+  ============================================================ -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- ============================================================
+       18. SCRIPTS
+  ============================================================ -->
+  <script src="js/script.js"></script>
+</body>
+</html>
